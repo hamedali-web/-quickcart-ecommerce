@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuickCart — Everyday finds</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="#"><span class="logo-mark">Q</span> quickcart<span class="dot">.</span></a>
+    <nav><a href="#products">Shop</a><a href="#why-us">Why QuickCart</a></nav>
+    <button class="cart-button" id="cart-toggle">🛒 Cart <span id="cart-count">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE LITTLE THINGS, DELIVERED</p>
+        <h1>Good finds.<br><span>Great prices.</span></h1>
+        <p class="hero-text">Discover everyday essentials and feel-good favourites, all in one place.</p>
+        <a class="primary-button" href="#products">Explore products <span>→</span></a>
+      </div>
+      <div class="hero-art"><div class="sun"></div><div class="hero-card card-one">🎧</div><div class="hero-card card-two">👟</div><div class="hero-card card-three">⌚</div><div class="hero-caption">Your next favourite is here.</div></div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="section-heading"><div><p class="eyebrow">OUR COLLECTION</p><h2>Popular right now</h2></div><span class="muted">Thoughtful picks for everyday life</span></div>
+      <div class="product-grid" id="product-grid"><p>Loading products…</p></div>
+    </section>
+
+    <section class="benefits" id="why-us">
+      <div><span>📦</span><h3>Easy ordering</h3><p>A simple, smooth shopping experience.</p></div>
+      <div><span>🔒</span><h3>Secure checkout</h3><p>Payments handled by Razorpay Checkout.</p></div>
+      <div><span>💬</span><h3>Here to help</h3><p>Friendly support when you need it.</p></div>
+    </section>
+  </main>
+
+  <footer><a class="logo" href="#"><span class="logo-mark">Q</span> quickcart<span class="dot">.</span></a><p>© 2026 QuickCart. Demo ecommerce store.</p></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart">
+    <div class="drawer-heading"><div><p class="eyebrow">YOUR BAG</p><h2>Shopping cart</h2></div><button class="close-button" id="cart-close">✕</button></div>
+    <div id="cart-items" class="cart-items"><p class="empty-cart">Your cart is empty.</p></div>
+    <div class="cart-bottom"><div class="total-row"><span>Subtotal</span><strong id="cart-total">₹0</strong></div><p class="small-note">Shipping and taxes are calculated at checkout.</p><button id="checkout-button" class="checkout-button">Proceed to payment →</button><p id="payment-message" class="payment-message"></p></div>
+  </aside>
+  <div class="toast" id="toast"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
